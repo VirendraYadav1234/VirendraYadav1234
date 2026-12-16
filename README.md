@@ -1,10 +1,10 @@
 # 💫 About Me:
 
-Spring Boot Associate Technical Consultant at **Mastek (Ahmedabad)** with strong expertise in **Java, Spring Boot, REST APIs, Microservices, and Oracle Database**.  
-I specialize in building **enterprise-grade backend systems**, **ERP data migration tools**, and **synthetic data generators** for large-scale Oracle Fusion projects.
+**Oracle Integration Cloud (OIC Gen3) Developer** and Associate Technical Consultant at **Mastek (Ahmedabad)**, building **Oracle Fusion ERP & HCM integrations** - file-based inbound flows (**SFTP, FBDI/FBDL, HDL**), **Oracle ATP** staging with **PL/SQL**, **BI Publisher** reports and **SOAP/REST adapters**.  
+Backed by a strong **Java & Spring Boot** background - I build Oracle Fusion data migration, comparison and testing tools.
 
-🚀 Passionate about clean architecture, performance optimization, and scalable system design.  
-🧠 Active competitive programmer with strong problem-solving skills.
+🚀 Passionate about clean integration design, reusable components and scalable systems.  
+🧠 Active competitive programmer - CodeChef 3⭐, 600+ DSA problems solved.
 
 ---
 
@@ -20,18 +20,25 @@ I specialize in building **enterprise-grade backend systems**, **ERP data migrat
 
 ## 💼 Experience:
 
-### 🏢 Associate Technical Consultant  
-**Mastek | Ahmedabad**  
+### 🏢 Associate Technical Consultant - Oracle Integration Cloud  
+**Mastek | Ahmedabad (Hybrid)**  
 *Oct 2024 – Present*
 
-- Architected and deployed **enterprise-grade full-stack applications** using **Java, Spring Boot, REST APIs, and Oracle DB**, processing **100K+ ERP records** with **99.9% accuracy**
-- Built and enhanced **Data Configurator modules** using **Spring MVC, JPA/Hibernate, and Oracle PL/SQL**, reducing **data migration time by 40%**
-- Engineered a **synthetic data generation engine** using **multithreading and design patterns (Factory, Builder)** to simulate **500K+ ERP records** across **10+ Oracle Fusion modules**
-- Optimized **complex SQL queries and PL/SQL procedures**, improving **query performance by 35%** through indexing and refactoring
+**Oracle Integration Cloud (OIC Gen3)** - 50+ integrations across GL, HCM, Payables/Procurement and a shared Utility project for a UK public-sector Oracle Fusion Cloud client:
+- **GL journals:** file-based inbound flows for 4 feeder systems - scheduled orchestrations, fixed-width file parsing, validation in **Oracle ATP**, **FBDL Journal Import (importBulkData)** and ERP callback handling
+- **HCM:** timesheet/element-entry feeds from 3 source systems loaded through **HCM Data Loader** (importAndLoadData), data-set status polling and **BIP** error reporting
+- **Payables & Procurement:** PO-matched **cXML eInvoices**, recurring invoices with SOAP account-combination validation, PO auto-receipts from BIP reports, value set loads via **ERP REST**
+- **Reusable components:** generic BIP report service, ETL monitoring scheduler, shared connections, lookups and libraries
+- **Technical Design Documents** from OIC CAR exports and mapping workbooks
+- Contributing to an **Oracle AI Agent** built in **Oracle Fusion AI Agent Studio**
+
+**Java & Spring Boot:**
+- Built a **Data Configurator** (Spring MVC, JPA/Hibernate, PL/SQL) that cut **data migration time by 40%**
+- Engineered a **synthetic data generation engine** (multithreading, Factory/Builder patterns) simulating **500K+ records across 10+ Oracle Fusion modules**
 
 ---
 
-### 🧑‍💻 Software Engineering Intern  
+### 🧑‍💻 Application Developer (Intern)  
 **Mastek | Ahmedabad**  
 *Jan 2024 – Apr 2024*
 
@@ -43,6 +50,21 @@ I specialize in building **enterprise-grade backend systems**, **ERP data migrat
 
 ## 🚀 Projects:
 
+### 🔹 Oracle Fusion ERP & HCM Integrations - OIC Gen3  
+**OIC Gen3 | FBDI/FBDL | HCM Data Loader | BI Publisher | Oracle ATP | PL/SQL | SOAP/REST**
+
+- 50+ integrations for a UK public-sector client covering GL journals, HCM element entries, cXML eInvoices, PO auto-receipts and value set loads
+
+### 🔹 Comparator - Oracle Fusion Instance Comparison & Configurator  
+**Java | Spring Boot | Thymeleaf | SOAP/REST**
+
+- Migrated a legacy **Oracle ADF** platform to **Spring Boot** to compare Oracle Fusion configurations across instances, with **baseline snapshots** to spot configuration drift after quarterly updates
+
+### 🔹 Glide Data Migrator  
+**Java | Spring Boot | JPA/Hibernate | Oracle SQL | SOAP/REST**
+
+- Loads large-scale ERP data into **Oracle Fusion Cloud** via SOAP/REST with **asynchronous batch execution** (CompletableFuture, thread pool), validation, error handling and retry logic
+
 ### 🔹 Enterprise Synthetic Data Generator  
 **Java | Spring Boot | Hibernate | Oracle DB | REST APIs | Microservices**
 
@@ -53,6 +75,9 @@ I specialize in building **enterprise-grade backend systems**, **ERP data migrat
 ---
 
 ## 💻 Tech Stack:
+
+### 🔗 Oracle Integration & Fusion  
+Oracle Integration Cloud (OIC Gen3), Oracle Fusion ERP & HCM, FBDI/FBDL, HCM Data Loader, BI Publisher, ESS Jobs, ERP Integration Service, ERP REST APIs, Oracle ATP, AI Agent Studio
 
 ### 🧑‍💻 Programming Languages  
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
